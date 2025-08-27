@@ -1,0 +1,66 @@
+/* Reset styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background image */
+body {
+  background-image: url('../imges/background.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* List item style */
+ul li {
+  background-color: transparent !important;
+  border-bottom: 2px solid white;
+}
+
+/* Input styling */
+input[type="text"] {
+  border: none;
+  border-bottom: 2px solid #e0e0e0;
+  border-radius: 0;
+  width: 108px;
+  color: white;
+  background-color: transparent;
+}
+
+input[type="text"]::placeholder {
+  color: #e0e0e0;
+}
+
+input[type="text"]:focus::placeholder {
+  color: black !important;
+}
+
+input[type="text"]:focus {
+  border: 2px solid #d6d6d6;
+  border-radius: 25px;
+  box-shadow: none;
+  width: 88% !important;
+}
+
+input[type="checkbox"] {
+  font-size: 32px;
+  margin-top: -0.5px;
+}
+
+input:focus {
+  box-shadow: none;
+}
+
+input:checked {
+  background-color: rgb(31, 170, 61)!important;
+  box-shadow: none;
+  border: none;
+}
+
+/* Task text color */
+#taskList .list-group-item span {
+  color: #ffffff;
+}
